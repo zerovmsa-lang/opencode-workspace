@@ -3,7 +3,7 @@
 ## Current State
 - Workspace: ~/opencode-workspace
 - Git branch: main
-- GitHub remote: not configured yet.
+- GitHub remote: configured as origin at https://github.com/zerovmsa-lang/opencode-workspace.git
 
 ## Important Existing Termux Components
 - OpenCode installation: ~/opencode
